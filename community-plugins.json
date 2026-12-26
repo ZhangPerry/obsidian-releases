@@ -85258,5 +85258,12 @@
     "author": "Anej Lah",
     "description": "Sync films from Letterboxd and books from Goodreads into notes, with covers, ratings and reading status. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "adonnisss/shelf-sync"
+  },
+  {
+    "id": "vaultbrief-llm-exporter",
+    "name": "VaultBrief — Clean Markdown & LLM Context Exporter",
+    "author": "PerryZ Studio",
+    "description": "Export clean Markdown and token-counted LLM context bundles from your Obsidian notes with zero telemetry. Optional Pro license unlocks folder batch bundling and tag exclusions.",
+    "repo": "ZhangPerry/vaultbrief-obsidian"
   }
 ]
