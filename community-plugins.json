@@ -85986,5 +85986,12 @@
     "author": "Tristano",
     "description": "Fly 3D bees made of zeros and ones behind your notes, in front of a honeycomb of digits. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "chewbemy/binary-bees"
+  },
+  {
+    "id": "promptpack-vault",
+    "name": "PromptPack Vault",
+    "author": "PerryZ",
+    "description": "Bundle active notes, linked wikilinks, folders, or tags into clean AI prompt context with token budgeting and local secret redaction. 100% offline.",
+    "repo": "ZhangPerry/obsidian-promptpack-vault"
   }
 ]
